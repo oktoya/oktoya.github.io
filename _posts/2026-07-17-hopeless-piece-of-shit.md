@@ -1,5 +1,5 @@
 ---
-title: "호프는 무슨 씨발놈아!"
+title: "호프는 무슨 염병할!"
 mdchirp_id: "257eed35-e6b6-4b0f-a6db-e2abfae02dd3"
 date: 2026-07-17 23:51:00 +0900
 categories: ["리뷰", "영화"]
