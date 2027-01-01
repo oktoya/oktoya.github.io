@@ -18,7 +18,7 @@ render_with_liquid: false
 <p role="status" class="small mt-2" style="min-height:1.5em"></p>
 <noscript>비밀글을 열려면 자바스크립트가 필요합니다.</noscript>
 </div>
-<script type="application/json" id="mdchirp-secret-data">{"v":1,"toc":"","iterations":600000,"salt":"38Wa+gfBrJ2ik4cqAIx+qQ==","iv":"WNHEZMMNyHDY3zY4","body":"a0Awo2xKtb6hKqOtHsF9cjCnRXhu0rADEnj/BZgt2nbdhicrLnfIn718/38lc8i/SHFPlQCafFsD/3rXdhNnV4iew3O/ZyasB81fOrxiNMOq7I6HHhYlxHlOrR+MpeuPUu25qPZ0F0CW8zedPiLe/NWhvGF/g1WucwKyYL99F+0g1fPC8TN8aLVKLzPq4hAYvbOL6AP+gt2QV+V7ejbLY/YWpV155p7LRHjCpwk5d5rvX7cFsMpV0DmWPeRv0ljbmft+c4TflcQm5iU4RlwaNe6IaAjP3qGSakK5tqgrun6Jx68NvJXchJeAvnPf7TeskNKvfwQGgXu5Wv4x9N1370bO73gcAL9R6YTtS9CEMWDvdUVRYL0CIb/wll8gWwirI/ZEHBrVhZUgN8RbsHVS66Nm"}</script>
+<script type="application/json" id="mdchirp-secret-data">{"v":1,"toc":"","iterations":600000,"salt":"Bc2mLnminIpujj8UQpDjWg==","iv":"J2mOyhXphRoz+QIM","body":"it7YKk16pR9a06i2BrHbBu1qjavqa2gJtKmvHEuA1eIdtQarA7W9FZHNOMQEG0indqS5Y5qSH3xnTddT4daUQxple7AHqhnzXo7UFJyhEt9wlFX0uQnUkGUnQWbLgAkP3kKrWWYzs3LNOZ/Hqr0D2yuMgAO/HGyfLf682cxJqt5TH8tz/69Nk61CJf2mcdkFY8JxZtxMhhfb1tekA9RH70WU/OCo6ABaTNQOImQAVH652Gk9oCoDpeHh2Iu/1c7P0TLIjNwOvUi0j0qgztdGv+LF26zTf+2TwcfKL/+fegT4R4aBpWoLcpt6Ic5whHewVbUzEQUqwQVpcAFKx89xX1fFznXivs1SH/XamIAFGe4YMhFgVpbzsogGvcnfaHYFodK5V58lfQRwh4iIImKVSC2uIbqjieO0rU9f4S+52caNIKFBpSJc/uc7uyItNwytCenQqQnTlokQf6v7MuICRQ+a"}</script>
 <script>
 /* global document, window, sessionStorage, location, crypto, atob, fetch, TextEncoder, TextDecoder, Blob, URL */
 /* 비밀글 페이지에 그대로 끼워 넣는다. 테마가 줄바꿈을 모두 없애므로 블록 주석만 쓰고 문장은 ; 로 끝낸다. */
