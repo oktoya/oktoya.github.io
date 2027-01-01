@@ -37,7 +37,7 @@ _경희대학교병원 로고_
 
 <br>
 
-<table>
+<table style="margin:0 auto">
 <thead>
 <tr><th colspan="2" style="text-align: center">요일 찾기</th></tr>
 </thead>
